@@ -1,0 +1,13 @@
+<h2>Posts desde jsonplaceholder - Padre</h2>
+
+@if (posts().length === 0) {
+  <p>Cargando datos...</p>
+} @else {
+  @for (post of posts(); track post.id) {
+    <article>
+      <h3>{{ post.title }}</h3>
+      <p>{{ post.body }}</p>
+      <small>User: {{ post.userId }} — ID: {{ post.id }}</small>
+    </article>
+  }
+}
